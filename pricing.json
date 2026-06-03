@@ -1,0 +1,33 @@
+{
+  "last_updated": "2026-06-03",
+  "models": [
+    {
+      "name": "Claude Opus 4.8",
+      "provider": "anthropic",
+      "encoding": "anthropic_api",
+      "input_per_mtok": 5.00,
+      "output_per_mtok": 25.00
+    },
+    {
+      "name": "Claude Opus 4.6",
+      "provider": "anthropic",
+      "encoding": "anthropic_api",
+      "input_per_mtok": 5.00,
+      "output_per_mtok": 25.00
+    },
+    {
+      "name": "Gemini 3.1 Pro",
+      "provider": "google",
+      "encoding": "o200k_base",
+      "input_per_mtok": 2.00,
+      "output_per_mtok": 12.00
+    },
+    {
+      "name": "GPT-5.3 Codex",
+      "provider": "openai",
+      "encoding": "o200k_base",
+      "input_per_mtok": 1.75,
+      "output_per_mtok": 14
+    }
+  ]
+}
